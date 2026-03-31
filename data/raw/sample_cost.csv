@@ -1,0 +1,5 @@
+date,service,resource,cost
+2025-01-01,VM,vm-1,100
+2025-01-01,Storage,blob-1,40
+2025-01-02,VM,vm-1,300
+2025-01-02,Storage,blob-1,45
